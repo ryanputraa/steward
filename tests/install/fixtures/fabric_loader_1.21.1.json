@@ -1,0 +1,4 @@
+[{"loader": {"separator": ".", "build": 9, "maven": "net.fabricmc:fabric-loader:0.16.10", "version": "0.16.10", "stable": false},
+  "intermediary": {"maven": "net.fabricmc:intermediary:1.21.1", "version": "1.21.1", "stable": true}, "launcherMeta": {}},
+ {"loader": {"separator": ".", "build": 9, "maven": "net.fabricmc:fabric-loader:0.16.9", "version": "0.16.9", "stable": true},
+  "intermediary": {"maven": "net.fabricmc:intermediary:1.21.1", "version": "1.21.1", "stable": true}, "launcherMeta": {}}]

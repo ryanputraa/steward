@@ -1,0 +1,6 @@
+[{"id": "V2", "project_id": "P1abcDEF", "name": "Cobble Pack 2.0", "version_number": "2.0.0", "game_versions": ["1.21.1"],
+  "loaders": ["fabric"], "version_type": "release", "date_published": "2024-12-01T00:00:00Z", "featured": false, "status": "listed",
+  "files": [{"hashes": {"sha1": "FILLED_BY_TEST", "sha512": "FILLED_BY_TEST"}, "url": "https://cdn.modrinth.com/data/P1abcDEF/versions/V2/Cobble%20Pack%202.0.mrpack",
+             "filename": "Cobble Pack 2.0.mrpack", "primary": true, "size": 0, "file_type": null}], "dependencies": []},
+ {"id": "V1", "project_id": "P1abcDEF", "name": "Cobble Pack 1.0", "version_number": "1.0.0", "game_versions": ["1.20.1"],
+  "loaders": ["fabric"], "version_type": "beta", "date_published": "2024-01-01T00:00:00Z", "files": [], "dependencies": []}]

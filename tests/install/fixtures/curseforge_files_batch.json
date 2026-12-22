@@ -1,0 +1,10 @@
+{"data": [
+ {"id": 7000001, "modId": 238222, "displayName": "jei-1.21.1-19.0.0.1.jar", "fileName": "jei-1.21.1-19.0.0.1.jar",
+  "hashes": [{"value": "FILLED_BY_TEST", "algo": 1}, {"value": "md5", "algo": 2}], "fileLength": 0,
+  "downloadUrl": "https://edge.forgecdn.net/files/7000/1/jei-1.21.1-19.0.0.1.jar", "gameVersions": ["1.21.1", "NeoForge", "Client", "Server"]},
+ {"id": 7000002, "modId": 238223, "displayName": "closed-1.0.jar", "fileName": "closed-1.0.jar",
+  "hashes": [{"value": "abc", "algo": 1}], "fileLength": 0, "downloadUrl": null, "gameVersions": ["1.21.1", "NeoForge"]},
+ {"id": 7000003, "modId": 238224, "displayName": "pretty-1.0.jar", "fileName": "pretty-1.0.jar",
+  "hashes": [{"value": "abc", "algo": 1}], "fileLength": 0, "downloadUrl": "https://edge.forgecdn.net/files/7000/3/pretty-1.0.jar",
+  "gameVersions": ["1.21.1", "NeoForge", "Client"]}
+]}

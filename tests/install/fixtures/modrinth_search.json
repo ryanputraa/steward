@@ -1,0 +1,6 @@
+{"hits": [{"project_id": "P1abcDEF", "project_type": "modpack", "slug": "cobble-pack", "author": "someone",
+  "title": "Cobble Pack", "description": "A pack about cobblestone", "categories": ["adventure", "fabric", "quilt"],
+  "display_categories": ["adventure", "fabric"], "versions": ["1.20.1", "1.21.1", "1.19.2", "23w45a"], "downloads": 123456,
+  "follows": 10, "icon_url": "https://cdn.modrinth.com/data/P1abcDEF/icon.png", "date_created": "2023-01-01T00:00:00Z",
+  "date_modified": "2024-12-01T00:00:00Z", "latest_version": "V2", "license": "MIT", "client_side": "required",
+  "server_side": "required", "gallery": []}], "offset": 0, "limit": 20, "total_hits": 1}

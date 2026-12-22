@@ -1,0 +1,7 @@
+{"minecraft": {"version": "1.21.1", "modLoaders": [{"id": "neoforge-21.1.77", "primary": true}]},
+ "manifestType": "minecraftModpack", "manifestVersion": 1, "name": "All the Mods 10", "version": "2.0", "author": "ATMTeam",
+ "files": [{"projectID": 238222, "fileID": 7000001, "required": true},
+           {"projectID": 238223, "fileID": 7000002, "required": true},
+           {"projectID": 238224, "fileID": 7000003, "required": true},
+           {"projectID": 238225, "fileID": 7000004, "required": false}],
+ "overrides": "overrides"}

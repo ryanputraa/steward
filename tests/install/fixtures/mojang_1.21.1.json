@@ -1,0 +1,3 @@
+{"id": "1.21.1", "type": "release", "javaVersion": {"component": "java-runtime-delta", "majorVersion": 21},
+ "downloads": {"client": {"sha1": "x", "size": 1, "url": "https://piston-data.mojang.com/v1/objects/x/client.jar"},
+               "server": {"sha1": "FILLED_BY_TEST", "size": 0, "url": "https://piston-data.mojang.com/v1/objects/59353fb40c36d304f2035d51e7d6e6baa98dc05c/server.jar"}}}

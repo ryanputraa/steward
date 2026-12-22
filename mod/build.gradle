@@ -1,0 +1,43 @@
+// Shared settings for common, neoforge and fabric. The loader projects compile common's source themselves
+// (srcDir), so each loader jar is self-contained; no Architectury, no shadowing.
+
+// Both loader plugins are put on the root classloader (versions from settings.gradle / gradle.properties), so
+// the subprojects share one copy of each.
+plugins {
+    id 'net.neoforged.moddev' apply false
+    id 'fabric-loom' apply false
+}
+
+subprojects {
+    apply plugin: 'java'
+
+    group = rootProject.mod_group
+    version = rootProject.mod_version
+
+    base {
+        archivesName = "${rootProject.mod_id}-${project.name}-${rootProject.minecraft_version}"
+    }
+
+    java {
+        toolchain.languageVersion = JavaLanguageVersion.of(21)
+    }
+
+    repositories {
+        mavenCentral()
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 21
+    }
+
+    tasks.withType(Jar).configureEach {
+        manifest {
+            attributes([
+                'Specification-Title'   : rootProject.mod_name,
+                'Implementation-Title'  : rootProject.mod_name,
+                'Implementation-Version': project.version,
+            ])
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{"data": [
+ {"id": 238222, "name": "Just Enough Items", "slug": "jei", "classId": 6, "allowModDistribution": true,
+  "links": {"websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/jei"}},
+ {"id": 238223, "name": "Closed Mod", "slug": "closed-mod", "classId": 6, "allowModDistribution": false,
+  "links": {"websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/closed-mod"}},
+ {"id": 238224, "name": "Pretty Shaders", "slug": "pretty", "classId": 6, "allowModDistribution": true,
+  "links": {"websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/pretty"}}
+]}

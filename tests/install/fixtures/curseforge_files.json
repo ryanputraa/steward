@@ -1,0 +1,13 @@
+{"data": [
+ {"id": 6000001, "gameId": 432, "modId": 925200, "isAvailable": true, "displayName": "All the Mods 10-2.0", "fileName": "ATM10-2.0.zip",
+  "releaseType": 1, "fileStatus": 4, "hashes": [{"value": "FILLED_BY_TEST", "algo": 1}], "fileDate": "2024-12-01T00:00:00Z",
+  "fileLength": 0, "downloadCount": 1, "downloadUrl": "https://edge.forgecdn.net/files/6000/1/ATM10-2.0.zip",
+  "gameVersions": ["1.21.1", "NeoForge"], "dependencies": [], "isServerPack": false, "serverPackFileId": null},
+ {"id": 6000002, "gameId": 432, "modId": 925200, "isAvailable": true, "displayName": "Server Files 2.0", "fileName": "Server-Files-2.0.zip",
+  "releaseType": 1, "fileStatus": 4, "hashes": [], "fileDate": "2024-12-01T00:00:01Z", "fileLength": 0, "downloadCount": 1,
+  "downloadUrl": "https://edge.forgecdn.net/files/6000/2/Server-Files-2.0.zip", "gameVersions": ["1.21.1", "NeoForge"],
+  "dependencies": [], "isServerPack": true, "parentProjectFileId": 6000001},
+ {"id": 5000001, "gameId": 432, "modId": 925200, "isAvailable": true, "displayName": "All the Mods 10-1.0", "fileName": "ATM10-1.0.zip",
+  "releaseType": 2, "fileStatus": 4, "hashes": [], "fileDate": "2024-08-01T00:00:00Z", "fileLength": 0, "downloadCount": 1,
+  "downloadUrl": null, "gameVersions": ["1.21.1", "NeoForge"], "dependencies": [], "isServerPack": false, "serverPackFileId": 5000002}
+]}

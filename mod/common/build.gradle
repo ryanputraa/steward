@@ -1,0 +1,15 @@
+// Loader-agnostic code. Compiled against vanilla Minecraft (Mojang mappings) through ModDevGradle's NeoForm
+// mode, only to check that it uses no loader classes and to give IDEs a classpath. The jars that ship are built
+// by :neoforge and :fabric, which compile this source themselves.
+plugins {
+    id 'net.neoforged.moddev'
+}
+
+neoForge {
+    neoFormVersion = project.neo_form_version
+}
+
+// Nothing to publish from here.
+tasks.named('jar') {
+    enabled = false
+}

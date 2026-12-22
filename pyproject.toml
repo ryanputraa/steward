@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steward-mc"
+version = "0.1.0a0"
+description = "Host a Minecraft server on a spare laptop, with Claude in the game chat"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = ["psutil>=5.9", "snowballstemmer>=2.2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+steward = "steward.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["steward*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md", "*.json", "*.txt", "*.html", "*.js", "*.css", "*.svg", "*.ico"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

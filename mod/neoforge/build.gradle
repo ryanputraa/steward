@@ -1,0 +1,30 @@
+plugins {
+    id 'net.neoforged.moddev'
+}
+
+// The shared, loader-agnostic code goes into this jar too.
+sourceSets.main.java.srcDir rootProject.file('common/src/main/java')
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        server {
+            server()
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+processResources {
+    def props = [version: project.version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand props
+    }
+}

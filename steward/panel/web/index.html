@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<title>Steward</title>
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form class="login-card" id="login-form">
+    <div class="brand-mark big"></div>
+    <h1>Steward</h1>
+    <p class="muted" id="login-note">Enter the panel password.</p>
+    <input type="password" id="login-pw" placeholder="Password" autocomplete="current-password">
+    <button class="btn primary" type="submit">Log in</button>
+    <p class="error" id="login-error"></p>
+  </form>
+</div>
+
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark"></div><div><b>Steward</b><span id="brand-sub">Minecraft server</span></div></div>
+    <nav id="nav"></nav>
+    <div class="sidebar-foot" id="sidebar-foot"></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h2 id="page-title">Status</h2>
+      <div class="top-right">
+        <span class="pill" id="status-pill"><i></i><span>…</span></span>
+      </div>
+    </header>
+    <section id="page" class="page"></section>
+  </main>
+
+  <nav class="tabbar" id="tabbar"></nav>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-card" id="modal-card"></div></div>
+<div id="toasts" class="toasts"></div>
+<script src="/js/core.js"></script>
+<script src="/js/status.js"></script>
+<script src="/js/players.js"></script>
+<script src="/js/console.js"></script>
+<script src="/js/claude.js"></script>
+<script src="/js/files.js"></script>
+<script src="/js/settings.js"></script>
+<script src="/js/records.js"></script>
+<script src="/js/hosting.js"></script>
+<script src="/js/setup.js"></script>
+<script src="/js/boot.js"></script>
+</body>
+</html>

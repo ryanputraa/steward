@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+showAsResourcePack = false
+
+[[mods]]
+modId = "steward"
+version = "${version}"
+displayName = "Steward Companion"
+description = '''
+Server-side companion for Steward: the /claude command (private requests to the server's AI assistant) and
+recipe, item tag, item and block dumps after every start and /reload. Clients don't need it.
+'''
+# Server-only mod: clients without it can join, and the server list doesn't flag a version mismatch.
+displayTest = "IGNORE_SERVER_VERSION"
+
+[[dependencies.steward]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.steward]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "SERVER"

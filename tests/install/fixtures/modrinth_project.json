@@ -1,0 +1,2 @@
+{"id": "P1abcDEF", "slug": "cobble-pack", "project_type": "modpack", "title": "Cobble Pack", "description": "A pack",
+ "client_side": "required", "server_side": "required", "versions": ["V1", "V2"]}

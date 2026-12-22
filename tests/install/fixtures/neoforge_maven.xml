@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>net.neoforged</groupId>
+  <artifactId>neoforge</artifactId>
+  <versioning>
+    <latest>21.4.10-beta</latest>
+    <release>21.4.10-beta</release>
+    <versions>
+      <version>20.4.237</version>
+      <version>21.0.167</version>
+      <version>21.1.77</version>
+      <version>21.1.80</version>
+      <version>21.1.9-beta</version>
+      <version>21.4.10-beta</version>
+    </versions>
+    <lastUpdated>20250110000000</lastUpdated>
+  </versioning>
+</metadata>

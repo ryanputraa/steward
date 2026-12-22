@@ -1,0 +1,6 @@
+[{"id": 130, "time": "2024-12-01T00:00:00Z", "channel": "STABLE", "commits": [],
+  "downloads": {"server:default": {"name": "paper-1.21.1-130.jar", "checksums": {"sha256": "FILLED_BY_TEST"}, "size": 0,
+                                   "url": "https://fill-data.papermc.io/v1/objects/abc/paper-1.21.1-130.jar"}}},
+ {"id": 131, "time": "2024-12-02T00:00:00Z", "channel": "BETA", "commits": [],
+  "downloads": {"server:default": {"name": "paper-1.21.1-131.jar", "checksums": {"sha256": "00"}, "size": 0,
+                                   "url": "https://fill-data.papermc.io/v1/objects/def/paper-1.21.1-131.jar"}}}]

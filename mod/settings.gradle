@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven {
+            name = 'NeoForged'
+            url = 'https://maven.neoforged.net/releases'
+        }
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+    }
+    // Versions come from gradle.properties; subprojects apply the plugins by id only.
+    plugins {
+        id 'net.neoforged.moddev' version "${moddev_version}"
+        id 'fabric-loom' version "${loom_version}"
+    }
+}
+
+rootProject.name = 'steward-companion'
+
+include 'common'
+include 'neoforge'
+include 'fabric'

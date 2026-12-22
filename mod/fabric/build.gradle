@@ -1,0 +1,21 @@
+plugins {
+    id 'fabric-loom'
+}
+
+// The shared, loader-agnostic code goes into this jar too.
+sourceSets.main.java.srcDir rootProject.file('common/src/main/java')
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+    def props = [version: project.version]
+    inputs.properties props
+    filesMatching('fabric.mod.json') {
+        expand props
+    }
+}
