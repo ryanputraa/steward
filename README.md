@@ -2,15 +2,17 @@
 
 Host a Minecraft server on your spare laptop, with Claude in the game chat.
 
-> **Current version: 0.1.0-alpha.** It passes its own tests, but nobody has run this version on a real server yet. See [Known limitations](#known-limitations).
+> Built from the setup that runs my own All the Mods 10 server, with around 430 mods on a Windows laptop. The full story is in [the write-up](https://www.ryanbudianto.com/projects/games/steward).
+>
+> **Current version: 0.1.0-alpha.** See [Known limitations](#known-limitations).
 
 ---
 
 ## Why this exists
 
-I run an All the Mods 10 server for my friends off a Windows laptop. Over time I wrote a pile of scripts to look after it: restart it when it crashes, back up the world, and let Claude answer questions in chat, because nobody remembers how to make anything in a pack with hundreds of mods.
+I run an All the Mods 10 server for my friends off a Windows laptop. It's looked after by a pile of scripts I built up along the way: they bring it back when it crashes, back up the world, work out what's causing lag, and let Claude answer questions in chat, because nobody remembers how to make anything in a pack with hundreds of mods.
 
-Those scripts only worked on my machine, with my paths and settings all over them. Steward is that setup rebuilt for any computer and other modpacks.
+Those scripts still run my server, but they only work on my machine, with my paths and settings all over them. Steward is that setup rebuilt for other computers and other modpacks.
 
 ---
 
@@ -95,7 +97,6 @@ pytest
 
 ## Known limitations
 
-- Not yet run against a real Minecraft server. The tests use fakes, so the modpack downloads, router port forwarding and HTTPS certificates in particular may need fixing.
 - The companion mod compiles but hasn't been loaded on a server. Steward doesn't install it for you, so you build it and drop it into `mods/` yourself.
 - macOS is untested.
 - NeoForge packs for Minecraft 1.20.1 can't be installed yet.

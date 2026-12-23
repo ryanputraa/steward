@@ -2,7 +2,7 @@
 
 From nothing to a modded server you and your friends can play on. Plan on 30 to 60 minutes, most of it waiting for downloads.
 
-This version hasn't been tried on a real server yet, so some steps may need a workaround. [Troubleshooting](troubleshooting.md) covers the likely ones.
+If a step doesn't go the way it says here, [Troubleshooting](troubleshooting.md) covers the likely reasons.
 
 ## Before you start
 
